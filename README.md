@@ -117,7 +117,7 @@ and exploring AI-powered applications.
 </a>
 
 <a href="https://codeforces.com/profile/Nilaksh7">
-<img src="https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<img src="https://img.shields.io/badge/Codeforces-Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 
 <a href="https://portfolio-gules-eight-86.vercel.app/">
