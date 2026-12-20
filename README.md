@@ -33,7 +33,7 @@ and exploring AI-powered applications.
 
 <p>
 🏆 <b>Knight (Rating: 1900+)</b> @ LeetCode<br/>
-⚡ <b>Pupil (Rating: 1350+)</b> @ Codeforces
+⚡ <b>Specialist (Rating: 1400+)</b> @ Codeforces
 </p>
 
 <p>
